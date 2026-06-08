@@ -1,0 +1,9 @@
+{
+  "name": "CardioSense AI",
+  "description": "A mobile-first ECG monitoring dashboard simulating Bluetooth connectivity, real-time data visualization, and Gemini-powered arrhythmia analysis.",
+  "requestFramePermissions": [
+    "microphone",
+    "bluetooth"
+  ],
+  "majorCapabilities": []
+}

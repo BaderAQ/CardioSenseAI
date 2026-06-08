@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3768 4193" width="3768" height="4193">
+  <defs>
+    <!-- Core PSMCHS Brand Gradients -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#005A36"/> <!-- PSMCHS Primary Green -->
+      <stop offset="100%" stop-color="#001F12"/> <!-- Deep Green/Black -->
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4CC9F"/> <!-- Light Gold -->
+      <stop offset="40%" stop-color="#C19A5B"/> <!-- PSMCHS Brand Gold -->
+      <stop offset="100%" stop-color="#73592F"/> <!-- Deep Metallic Gold -->
+    </linearGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Professional Studio Lighting Effects -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="35" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="hyperGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="80" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="60" stdDeviation="60" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Transparent Canvas Base (for flexible APK icon masking) -->
+  <rect width="3768" height="4193" fill="transparent"/>
+
+  <!-- Main App Icon Backdrop (Squircle/Shield) -->
+  <g filter="url(#dropShadow)">
+    <rect x="284" y="496.5" width="3200" height="3200" rx="900" fill="url(#bg)"/>
+  </g>
+
+  <!-- Technical Ring Elements -->
+  <circle cx="1884" cy="2096.5" r="1050" fill="none" stroke="url(#gold)" stroke-width="16" opacity="0.35"/>
+  <circle cx="1884" cy="2096.5" r="1250" fill="none" stroke="url(#gold)" stroke-width="6" opacity="0.15"/>
+  <circle cx="1884" cy="2096.5" r="1350" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="20 40" opacity="0.3"/>
+
+  <!-- Symbolic Medical Heart Container -->
+  <path d="M 1884 2650
+           C 1884 2650, 984 1850, 984 1300
+           C 984 850, 1350 600, 1884 1050
+           C 2418 600, 2784 850, 2784 1300
+           C 2784 1850, 1884 2650, 1884 2650 Z"
+        fill="none" stroke="url(#gold)" stroke-width="35" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+
+  <!-- High-Fidelity ECG Waveform Overlay -->
+  <!-- Represents the core capability of the app: real complex waveforms -->
+  <path d="M 600 2096.5 
+           L 1150 2096.5 
+           L 1250 1850 
+           L 1350 2200 
+           L 1500 2096.5
+           L 1650 1400 
+           L 1850 3100 
+           L 2100 1200 
+           L 2250 2400 
+           L 2450 2096.5
+           L 3168 2096.5"
+        fill="none" stroke="#FFFFFF" stroke-width="85" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <!-- Inner High-Intensity Core of the Line -->
+  <path d="M 1520 2096.5 L 1650 1400 L 1850 3100 L 2100 1200 L 2220 2300"
+        fill="none" stroke="url(#pulse)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" filter="url(#hyperGlow)"/>
+
+  <!-- App Typography & Branding -->
+  <text x="1884" y="3250" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, sans-serif" font-weight="900" font-size="200" fill="#FFFFFF" text-anchor="middle" letter-spacing="12">CARDIOSENSE AI</text>
+  
+  <text x="1884" y="3420" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, sans-serif" font-weight="600" font-size="80" fill="#E4CC9F" text-anchor="middle" letter-spacing="45">P S M C H S</text>
+
+  <!-- Minor aesthetic dots -->
+  <circle cx="1884" cy="3580" r="15" fill="#C19A5B"/>
+  <circle cx="1784" cy="3580" r="8" fill="#C19A5B" opacity="0.5"/>
+  <circle cx="1984" cy="3580" r="8" fill="#C19A5B" opacity="0.5"/>
+</svg>
